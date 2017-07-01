@@ -7,6 +7,7 @@ The GovFollower API database contains several files in the assets directory that
 In order to insert this seed data into the database, you need to run several commands from the rails console.
 
 1. First launch the rails console in your command line.
+    
     rails c
 
 2. Once the rails command line interface opens, run the following command to seed the states table.
