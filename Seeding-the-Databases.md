@@ -6,24 +6,28 @@ The GovFollower API database contains several files in the assets directory that
 
 In order to insert this seed data into the database, you need to run several commands from the rails console.
 
-First launch the rails console in your command line.
+LAUNCH RAILS CONSOLE
     
     rails c
 
-Once the rails command line interface opens, run the following command to seed the states table.
+SEED STATES DATA (in rails console)
 
     CsvImporters::UsStatesImporter.new().perform
 
-In the rails command line interface, run the command to seed the districts table.
+SEED DISTRICTS DATA (in rails console)
 
     CsvImporters::DistrictsImporter.new().perform
 
-In the rails command line interface, run the command to seed the house_reps table.
+SEED HOUSE DATA (in rails console)
 
     JsonImporters::HouseImporter.new().perform
 
-In the rails command line interface, run the command to seed the senate_reps table.
+SEED SENATE DATA (in rails console)
 
     JsonImporters::SenateImporter.new().perform
+
+EXIT RAILS CONSOLE
+
+    exit
 
 That should fill your states, districts, house_reps and senate_reps tables with data.
